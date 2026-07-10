@@ -16,6 +16,10 @@ On **each** computer, in the project folder:
 pip install -r requirements.txt
 ```
 
+### macOS: shaders / black window
+
+By default **no** GL version is forced (fewer blank-frame issues). If the log shows GLSL errors, try `FPS_GL_VERSION=41` or `33`. The level starts in **day** mode so you can see the world; press **Q** for night.
+
 ## 2. Find the host’s LAN IP
 
 On the computer that will **Host**:

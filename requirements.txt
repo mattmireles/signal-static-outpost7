@@ -1,3 +1,5 @@
 numpy>=1.26
 matplotlib>=3.8
-ursina>=8.3
+# Ursina 8.x needs Python >=3.12; use 7.x on 3.11 (e.g. Homebrew python3.11).
+ursina>=8.3; python_version >= "3.12"
+ursina>=7.0,<8; python_version < "3.12"
